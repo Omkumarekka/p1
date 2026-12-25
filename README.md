@@ -2,9 +2,10 @@
 
 Hi! This is my Week 1 assignment where I downloaded a free Indian rainfall dataset, cleaned it in Excel, and prepared a short 3-page report with before/after screenshots.
 
-**Name:** Om kumar ekka
+**Name:** Om Kumar Ekka 
 **Dataset Source:** [data.gov.in](https://data.gov.in/resource/sub-divisional-monthly-rainfall-1901-2017) | [Kaggle - Rainfall in India](https://www.kaggle.com/datasets/rajanand/rainfall-in-india)  
-**Tool Used:** Microsoft Excel
+**Google Sheet:** [Indian Rainfall 1901-2015 (Cleaned)](https://docs.google.com/spreadsheets/d/1urHDrZtikv96Sgsmv0SizkheNFCHNMgnhHkNvNrMLAY/edit?usp=drivesdk)  
+**Tool Used:** Microsoft Excel / Google Sheets
 
 ## Before and After
 | What I checked | Raw Data | Cleaned Data |
